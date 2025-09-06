@@ -12,10 +12,29 @@ const generateRow = (size = 16) => {
     cellRow.classList = "row";
     for (let i = 0; i < size; i++) {
         cellRow.innerHTML += `
-            <div class="cell"><div>
+            <div class="cell"></div>
         `;
     }
     return cellRow;
 }
 
+const getRandomColor = () => {
+    const letters = "0123456789ABCDEF";
+    let color = "#";
+    for (let i = 0; i < 6; i++) {
+        color += letters[Math.floor(Math.random() * 16)];
+    }
+
+    return color;
+}
+
+const changeColor = (cell) => {
+    cell.style.backgroundColor = getRandomColor();
+}
+
 generateGrid();
+
+const cells = document.querySelectorAll(".cell");
+cells.forEach(cell => {
+    cell.addEventListener("mouseover", () => changeColor(cell));
+})
