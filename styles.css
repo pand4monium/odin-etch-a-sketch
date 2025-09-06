@@ -8,14 +8,29 @@ header {
     font-size: 64px;
     font-weight: 900;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     background-color: aqua;
+    padding: 30px;
+    margin-bottom: 30px;
 }
 
 #container {
     display: flex;
     flex-direction: column;
     width: 1000px;
+    justify-self: center;
+}
+
+button {
+    font-size: 24px;
+    width: 200px;
+    height: 100px;
+    margin-right: 30px;
+    border-radius: 50px;
+    border: darkblue solid 10px;
+    background-color: aqua;
+    font-weight: 700;
+    color: darkblue;
 }
 
 .row {
